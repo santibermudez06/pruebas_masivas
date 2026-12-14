@@ -1,0 +1,40 @@
+.login-box {
+  width: 320px;
+  margin: 80px auto;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.login-box h2 {
+  margin: 0 0 15px;
+  font-size: 20px;
+}
+
+.login-box label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #aaa;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 9px;
+  margin-top: 14px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.login-message {
+  margin-top: 12px;
+  font-size: 14px;
+}
